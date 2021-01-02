@@ -1,0 +1,9 @@
+name: CubeCraft
+main: me.serega100.cubecraft.CubeCraft
+version: 1.0.2
+author: [serega100,DarkPhantom1337]
+api-version: 1.16
+
+commands:
+  cubecraft:
+    aliases: [cc]

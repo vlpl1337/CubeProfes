@@ -1,0 +1,22 @@
+recipe:
+  shaped: false
+  ingredient0:
+    ==: org.bukkit.inventory.ItemStack
+    v: 1976
+    type: BOOK
+  ingredient1:
+    ==: org.bukkit.inventory.ItemStack
+    v: 1976
+    type: LEATHER
+  ingredient2:
+    ==: org.bukkit.inventory.ItemStack
+    v: 1976
+    type: PHANTOM_MEMBRANE
+  result:
+    ==: org.bukkit.inventory.ItemStack
+    v: 1976
+    type: BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: §6Книга профессий

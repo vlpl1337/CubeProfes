@@ -1,0 +1,41 @@
+material:
+  back: "ARROW"
+  edit: "FEATHER"
+  complete-edit: "NAME_TAG"
+  cancel: "BARRIER"
+  shaped: "GREEN_STAINED_GLASS_PANE" # Индикатор форменного крафта
+  shapeless: "RED_STAINED_GLASS_PANE" # Индикатор бесформенного крафта
+  prev-page: "ARROW"
+  next-page: "ARROW"
+  new: "OAK_SIGN"
+  remove: "BARRIER"
+  copy: "PAPER"
+  replace-info: "PAPER"
+  agree: "EMERALD_BLOCK"
+  deny: "REDSTONE_BLOCK"
+text:
+  back: "Назад"
+  edit: "Редактировать"
+  complete-edit: "Сохранить"
+  cancel: "Отменить редактирование"
+  shaped: "Форменный крафт"
+  shapeless: "Бесформенный крафт"
+  click-to-switch: "Нажмите для изменения значения"
+  prev-page: "Предыдущая страница"
+  next-page: "Следующая страница"
+  new: "Добавить новый рецепт"
+  remove: "Удалить"
+  copy: "Скопировать"
+  replace_info_name: "Подтверждение замены"
+  replace_info_lore:
+  - "Такой рецепт уже существует."
+  - "Вы действительно его желаете заменить?"
+  agree: "Подтвердить замену"
+  deny: "Отменить замену"
+
+message:
+  success-edit: "Вы успешно сохранили данный рецепт"
+  remove: "Вы удалили рецепт"
+ProfesMenu:
+  Name: "§eТвои профессии"
+  Slot: 9
