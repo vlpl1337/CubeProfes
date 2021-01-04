@@ -72,7 +72,6 @@ public class CubeCraft extends JavaPlugin {
 				}
 			}
 			getLogger().info("->> Disabled craft: " + s);
-
 		}
 		Bukkit.getConsoleSender()
 				.sendMessage("§a[§eCubeCraft§a] §f-> §aPlugin succesfully enabled! // by Darkphantom1337, 2021");
