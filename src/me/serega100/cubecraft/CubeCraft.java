@@ -64,15 +64,18 @@ public class CubeCraft extends JavaPlugin {
 		this.recipeListGui = new RecipeListGui();
 		Iterator<Recipe> it = getServer().recipeIterator();
 		Recipe recipe;
-		for (String s : catfile.getDisabledCrafts()) {
-			while (it.hasNext()) {
-				recipe = it.next();
+
+		while (it.hasNext()) {	
+			recipe = it.next();
+			for (String s : catfile.getDisabledCrafts()) {
 				if (recipe != null && recipe.getResult().getType() == Material.valueOf(s.toUpperCase())) {
 					it.remove();
+					getServer().removeRecipe(new NamespacedKey(this, s.toLowerCase()));
+					getLogger().info("->> Disabled craft: " + s);
 				}
 			}
-			getLogger().info("->> Disabled craft: " + s);
 		}
+
 		Bukkit.getConsoleSender()
 				.sendMessage("§a[§eCubeCraft§a] §f-> §aPlugin succesfully enabled! // by Darkphantom1337, 2021");
 	}
